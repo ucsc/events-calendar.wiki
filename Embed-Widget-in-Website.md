@@ -43,11 +43,9 @@ When you are satisfied with your widget preview, click the `Generate Embed Code`
 
 ![widget-generate](https://user-images.githubusercontent.com/1000543/217967956-d4436908-9f79-4182-80d9-4ab09554bf15.png)
 
-And the generated code will appear.
+And the generated embed code will appear that can be copied and pasted into your website.
 
 ![widget-generated-embed](https://user-images.githubusercontent.com/1000543/217968107-26e565aa-4a6e-4a52-879b-745b0676b70d.png)
-
-This will generate an embed script that can be copied and pasted into your website.
 
 #### Bonus: Remove Localist branding footer
 
@@ -55,7 +53,7 @@ The default embed code includes a footer that brands your embed as coming from L
 
 ![widget-localist-branding](https://user-images.githubusercontent.com/1000543/217972038-51f953e2-f995-404b-b923-34e8a15011f4.png)
 
-Prior to copying the embed code, you may remove this branding footer. Select all the code between `<div id="lclst_widget_footer">` and its closing `</div>`, including the `<divs>` themselves, and delete it. 
+Prior to copying the embed code, you may remove this branding footer. Select all the code between `<div id="lclst_widget_footer">` and its closing `</div>` and delete it. 
 
 ![widget-remove-localist](https://user-images.githubusercontent.com/1000543/217972799-fc492cd5-dcfe-4902-b1ed-40fbd80b36ec.png)
 
