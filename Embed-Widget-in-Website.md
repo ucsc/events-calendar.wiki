@@ -10,7 +10,7 @@ The [UCSC Events Calendar](https://calendar.ucsc.edu/) has a Widget Builder that
 
 Clicking this link will bring you to the **Widget Builder** page where you will be met with a series of prompts to customize your embed. Customize your widget using this form. However, 
 
-#### there are a few items to pay special attention to:
+#### There are a few items to pay special attention to:
 
 * **Template:** the branded UC Santa Cruz templates can be selected under the `Template:` drop down menu.
 
