@@ -59,6 +59,9 @@ Prior to copying the embed code, you may remove this branding footer. Select all
 
 ![widget-remove-localist](https://user-images.githubusercontent.com/1000543/217972799-fc492cd5-dcfe-4902-b1ed-40fbd80b36ec.png)
 
+Then copy the remaining code.
+
+![widget-copy-embed-code](https://user-images.githubusercontent.com/1000543/218110846-abb2ce23-d425-469e-86c7-567aaabc5571.png)
 
 ## Embed Widget Code in website
 
