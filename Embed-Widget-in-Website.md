@@ -64,4 +64,4 @@ The best way to embed your widget code is as raw html.
 
 ### Embed in WordPress
 
-The UC Santa Cruz network of websites uses the WordPress platform, which uses block-based content editing. If you are embedding this code in a WordPress site, use the block editor to select the `<html/>`
+Many UC Santa Cruz websites use the WordPress platform, which mainly uses block-based content editing. If you are embedding this code in a WordPress site, use the block editor to select the `Custom HTML` block
