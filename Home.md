@@ -2,4 +2,4 @@ Welcome to the [UC Santa Cruz Events Calendar](https://calendar.ucsc.edu/) wiki.
 
 This resource is continuously expanding. If you have an issue that is not addressed here, you may find it in [The Localist Knowledge Basse](https://support.localist.com/). 
 
-You ma also contact [Jason Chafin](https://campusdirectory.ucsc.edu/cd_detail?uid=jchafin) if you need additional help.
+You may also contact [Jason Chafin](https://campusdirectory.ucsc.edu/cd_detail?uid=jchafin) if you need additional help.
