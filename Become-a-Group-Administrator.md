@@ -10,9 +10,7 @@ If you haven't already done so, he first step is to create an account on the Eve
 
 ![events-login-link](https://user-images.githubusercontent.com/1000543/221927507-b822298e-b9d8-4354-a45f-da0fee6da67f.png)
 
-Using your UCSC email address, you may create a user account and password.
-
-You may also "Login with Google" to select your UCSC account.
+Using your UCSC email address, you may create a user account and password. You may also "Login with Google" to select your UCSC account.
 
 ![events-create-account-screen](https://user-images.githubusercontent.com/1000543/221927726-750575da-1355-41e7-851c-fec49374ff2e.png)
 
