@@ -34,4 +34,4 @@ Once you are satisfied, click the "View Group Landing Page" link at the top righ
 
 Take note of this link URL. This is *your group page*. You may include it in correspondence, link to it from your website, etc. 
 
-You may also want to review our instructions to [add a calendar widget to your web page](#).
+You may also want to review our instructions to [add a calendar widget to your web page](https://github.com/ucsc/localist-widget-themes/wiki/Add-a-calendar-widget-to-a-web-page).
