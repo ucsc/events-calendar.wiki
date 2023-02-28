@@ -10,7 +10,7 @@ If you haven't already done so, the first step is to create an account on the Ev
 
 ![events-login-link](https://user-images.githubusercontent.com/1000543/221927507-b822298e-b9d8-4354-a45f-da0fee6da67f.png)
 
-Using your UCSC email address, you may create a user account and password. You may also "Login with Google" to select your UCSC account. Once you create an account, you will get an email asking you to verify your new account. _**Please check your email inbox**_.
+You may create a user account and password. You may also "Login with Google" to select your UCSC account. Once you create an account, you will get an email asking you to verify your new account. _**Please check your email inbox**_.
 
 ![events-create-account-screen](https://user-images.githubusercontent.com/1000543/221927726-750575da-1355-41e7-851c-fec49374ff2e.png)
 
