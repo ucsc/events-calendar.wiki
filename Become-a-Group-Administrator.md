@@ -1,4 +1,4 @@
-If you are the administrator of an official UC Santa Cruz group, you can obtain elevated priveleges for administering your group's page on the [Events Calendar](https://calendar.ucsc.edu/), these priveleges include:
+If you are the administrator of an official UC Santa Cruz group, you may obtain elevated priveleges for administering your group's page on the [Events Calendar](https://calendar.ucsc.edu/), these priveleges include:
 
 - bypassing the "pending" queue
 - customizing your groups landing page with additional group information (group's website, social media, etc.)
