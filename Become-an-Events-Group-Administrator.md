@@ -1,0 +1,1 @@
+Become an events group administrator
