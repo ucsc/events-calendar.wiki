@@ -8,15 +8,15 @@ If you are the administrator of an official UC Santa Cruz group, you can obtain 
 
 The first step is to create an account on the Events Calendar using your @ucsc.edu email account.
 
-[Insert Picture: events-login-link.png]
+![events-login-link](https://user-images.githubusercontent.com/1000543/221927507-b822298e-b9d8-4354-a45f-da0fee6da67f.png)
 
 Using your UCSC email address, you may create a user account and password.
 
 You may also "Login with Google" to select your UCSC account.
 
-[Insert picture: events-create-account-screen.png]
+![events-create-account-screen](https://user-images.githubusercontent.com/1000543/221927726-750575da-1355-41e7-851c-fec49374ff2e.png)
 
-Once you create an account, you will get an email asking you to verify your new account. Please check your email inbox.
+Once you create an account, you will get an email asking you to verify your new account. _**Please check your email inbox**_.
 
 ## Notify the authorities
 
@@ -28,10 +28,10 @@ Now that you are a Group Administrator, go customize your page!
 
 Add a description, a link to your group's website, social media properties, a custom banner image.
 
-[insert photo: events-group-edit]
+![events-edit-group](https://user-images.githubusercontent.com/1000543/221928054-bd6f6e7f-c1cf-4ba5-b67c-87c349f291cc.png)
 
 Once you are satisfied, click the "View Group Landing Page" link at the top right.
 
-[insert photo: view group landing page]
+![view-group-landing-page](https://user-images.githubusercontent.com/1000543/221928146-5280722a-7136-4e37-bbad-85aa6503e316.png)
 
-Take not of this link url. This is *your group page*. You may include it in correspondence, link to it from your website, etc. You may also want to review our instructions to [add a calendar widget to your web page](#).
+Take not of this link URL. This is *your group page*. You may include it in correspondence, link to it from your website, etc. You may also want to review our instructions to [add a calendar widget to your web page](#).
