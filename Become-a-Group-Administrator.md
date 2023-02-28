@@ -16,7 +16,7 @@ You may create a user account and password. You may also "Login with Google" to 
 
 ## Notify the authorities
 
-Once you have created and verified your new account contact [Jason Chafin](https://campusdirectory.ucsc.edu/cd_detail?uid=jchafin) on the C&M Web Team. He will grant you the proper permissions.
+Once you have created and verified your new account, contact [Jason Chafin](https://campusdirectory.ucsc.edu/cd_detail?uid=jchafin) on the C&M Web Team. He will grant you the proper permissions.
 
 ## Wield your new powers
 
