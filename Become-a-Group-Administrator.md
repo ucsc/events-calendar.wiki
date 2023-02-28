@@ -28,7 +28,7 @@ Add a description, a link to your group's website, social media properties, a cu
 
 ## Your custom link
 
-Once you are satisfied, click the "View Group Landing Page" link at the top right of the page.
+Once you are satisfied with your edits, click the "View Group Landing Page" link at the top right of the page.
 
 ![view-group-landing-page](https://user-images.githubusercontent.com/1000543/221928146-5280722a-7136-4e37-bbad-85aa6503e316.png)
 
