@@ -618,7 +618,7 @@ color: #127BA2; }
 </ul>
 ````
 
-## Template S
+## Template 7
 
 ````html
 <style>
@@ -807,7 +807,7 @@ display: none;
 </ul>
 ````
 
-## Template X
+## Template 5
 
 ````html
 <style>
